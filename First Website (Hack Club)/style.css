@@ -1,0 +1,26 @@
+body{
+ background: linear-gradient(rgb(206, 219, 16), rgb(235, 142, 3), rgb(226, 40, 40));
+}
+h1{
+    color: red;
+    font-family: "Fredoka", sans-serif;
+    text-decoration: underline
+}
+
+h3{
+    color: black;
+    font-family: "Fredoka"
+
+}
+
+p{
+    color: black;
+    font-family: "Fredoka", sans-serif;
+    font-size: 20px;    
+}
+
+h4{
+    color:black;
+    font-family: "Fredoka", sans-serif;
+    font-size: 20px;
+}
